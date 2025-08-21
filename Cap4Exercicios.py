@@ -43,7 +43,7 @@ linha = np.random.randint(0, zer.shape[0])
 coluna = np.random.randint(0, zer.shape[1])
 
 zer[linha, coluna] = 1
-print(f"\nMatriz com 1 adicionado na posição ({linha}, {coluna}):\n", zer)
+print(f"\n Matriz com 1 adicionado na posição ({linha}, {coluna}):\n", zer)
 #Solicitando a jogada
 line = int(input("Escolha a linha (0 ou 1): "))
 column = int(input("Escolha a coluna (0 ou 1): "))
